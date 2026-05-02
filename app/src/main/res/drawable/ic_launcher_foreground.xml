@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer shadow/outline for better contrast if needed, but keeping it minimal -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,38 C44,33 32,33 26,38 L26,74 C32,69 44,69 54,74 C64,69 76,69 82,74 L82,38 C76,33 64,33 54,38 Z" />
+
+    <!-- Spine of the book -->
+    <path
+        android:strokeColor="#E8EAF6"
+        android:strokeWidth="1"
+        android:pathData="M54,39 L54,73" />
+
+    <!-- Decorative lines to represent text -->
+    <path
+        android:strokeColor="#E8EAF6"
+        android:strokeWidth="0.8"
+        android:pathData="M32,45 L48,45 M32,50 L48,50 M32,55 L40,55" />
+    <path
+        android:strokeColor="#E8EAF6"
+        android:strokeWidth="0.8"
+        android:pathData="M60,45 L76,45 M60,50 L76,50 M60,55 L68,55" />
+</vector>

@@ -1,0 +1,4 @@
+<resources>
+
+    <style name="Theme.Readora" parent="Theme.MaterialComponents.Light" />
+</resources>

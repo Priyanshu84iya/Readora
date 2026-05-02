@@ -1,0 +1,4 @@
+Welcome to Readora!
+This is a sample text file to demonstrate the TXT reading capability.
+Readora supports various formats including PDF, EPUB, MOBI, RTF, and TXT.
+Enjoy your reading experience!
